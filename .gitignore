@@ -1,0 +1,46 @@
+.claude
+
+# --- KiCad ---
+# Lock files written while a board/schematic is open
+*.lck
+~*.lck
+
+# Backups and autosaves
+*-backups/
+*.bak
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+\#auto_saved_files\#
+
+# Local, per-user editor state (window layout, last used settings)
+*.kicad_prl
+fp-info-cache
+
+# Netlists and other regenerable intermediates
+*.net
+*.xml
+
+# --- Antenna Designer plugin ---
+# Timestamped run outputs (large, fully regenerable from the board +
+# simulation/pcb.yaml). The current-run artifacts sitting directly in
+# simulation/ are kept so each example can be viewed without a re-run.
+**/simulation/results/
+
+# plugin generated items:
+**/simulation/gerbers/
+**/simulation/pcb_grid.html
+**/simulation/pcb_grid.js
+**/simulation/pcb_report.html
+**/simulation/pcb_data.js
+**/simulation/pcb.yaml
+# **/simulation/settings.yaml
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
