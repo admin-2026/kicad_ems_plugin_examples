@@ -14303,17 +14303,6 @@
 		(uuid "68cdb9fe-4332-41e9-a145-6e774a94b9b9")
 	)
 	(gr_line
-		(start 153.7 73.6)
-		(end 152.8 73.6)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "F.Cu")
-		(net 61)
-		(uuid "73e94596-ee85-4f47-aaf3-7af834aface4")
-	)
-	(gr_line
 		(start 150.1 79.15)
 		(end 150.1 78.75)
 		(stroke

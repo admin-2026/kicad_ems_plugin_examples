@@ -4,16 +4,14 @@ app: Bluetooth / BLE (2.4 GHz)
 freq: 2.45
 bandwidth: 100
 impedance: 50
-time_auto: true
-time:
 coarse_air: true
 no_refine_xy: true
 mur: false
 conformal: true
 adaptive: false
 refine_adaptive: true
-auto_ground: true
 feed_snap_to_center: true
+mesh_fit_cell: true
 mesh_nudge: true
 copper_cells: 2
 model: sibc — skin-effect loss
@@ -47,6 +45,9 @@ materials.sub0.tand:
 marker_width: 100
 feed_layer: F_Cu
 marker_layer: User.2
+time_auto: true
+time:
+auto_ground: true
 scan.lmonopole.param: length
 scan.lmonopole.count: 5
 scan.lmonopole.length.min: 22.0

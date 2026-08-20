@@ -29,13 +29,12 @@ fp-info-cache
 **/simulation/results/
 
 # plugin generated items:
-**/simulation/gerbers/
-**/simulation/pcb_grid.html
-**/simulation/pcb_grid.js
-**/simulation/pcb_report.html
-**/simulation/pcb_data.js
-**/simulation/pcb.yaml
-# **/simulation/settings.yaml
+**/simulation/
+!**/simulation/settings.yaml
+
+lora/lora.kicad_pro
+patch_antenna/patch_antenna.kicad_pro
+nrf_dev_board/dev_board.kicad_pro
 
 # --- OS / editor ---
 .DS_Store

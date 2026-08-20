@@ -1,0 +1,74 @@
+# Antenna Designer saved settings.
+# Rewritten when the dialog closes or a run starts; safe to delete.
+app: LoRa 868 MHz (EU)
+freq: 0.868
+bandwidth: 100
+impedance: 50
+coarse_air: true
+no_refine_xy: true
+mur: true
+conformal: true
+adaptive: true
+refine_adaptive: true
+feed_snap_to_center: true
+mesh_nudge: true
+copper_cells: 2
+model: sibc — skin-effect loss
+ground_check: strict
+adv.cell_mm:
+adv.substrate_cell_mm:
+adv.mesh_ratio:
+adv.margin_mm:
+adv.air_cell_mm:
+adv.pml_cells:
+adv.mesh_budget_gb:
+adv.feature_max_mm:
+adv.feature_min_cell_mm:
+adv.via_min_cell_mm:
+adv.refine_n:
+adv.adaptive_n:
+adv.fmax_ghz:
+adv.flow_ghz:
+adv.steps:
+adv.threads:
+adv.port_resistance:
+adv.min_raster_mm:
+adv.auto_ground_radius_mm:
+materials.metal0.choice: Copper
+materials.metal0.sigma:
+materials.metal1.choice: Copper
+materials.metal1.sigma:
+materials.sub0.choice: From board stackup
+materials.sub0.eps:
+materials.sub0.tand:
+marker_width: 100
+feed_layer: F_Cu
+marker_layer: User.2
+time_auto: true
+time:
+auto_ground: true
+scan.lmonopole.param: length
+scan.lmonopole.count: 5
+scan.lmonopole.length.min:
+scan.lmonopole.length.max:
+scan.lmonopole.length: 30.591
+scan.lmonopole.width.min: 0.2
+scan.lmonopole.width.max: 2
+scan.lmonopole.width: 1
+scan.lmonopole.stem.min:
+scan.lmonopole.stem.max:
+scan.lmonopole.stem:
+scan.ifa.param: length
+scan.ifa.count: 5
+scan.ifa.length.min:
+scan.ifa.length.max:
+scan.ifa.length: 30.591
+scan.ifa.width.min: 0.2
+scan.ifa.width.max: 2
+scan.ifa.width: 1
+scan.ifa.height.min:
+scan.ifa.height.max:
+scan.ifa.height:
+scan.ifa.tap.min:
+scan.ifa.tap.max:
+scan.ifa.tap:
