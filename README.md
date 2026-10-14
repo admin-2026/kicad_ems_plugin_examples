@@ -18,8 +18,8 @@ The FDTD solver ships with the plugin — nothing else to install.
 
 ## Examples
 
-All four are 2-layer boards on 1.51 mm FR4 with the feed marked by an
-`AntennaFeedMarker` footprint on `User.2`.
+All five are 2-layer FR4 boards (1.51 mm, except `dual_yagi_uda/` at 1.6 mm)
+with the feed marked by an `AntennaFeedMarker` footprint on `User.2`.
 
 - **`nrf_dev_board/`** — An nRF USB dev board with an on-board 2.4 GHz
   antenna. 21.5 × 47.9 mm, meandered IFA, tuned for BLE at 2.45 GHz.
@@ -31,6 +31,10 @@ All four are 2-layer boards on 1.51 mm FR4 with the feed marked by an
 - **`lora/`** — An 868 MHz (EU) LoRa antenna on a 50.5 × 50.5 mm board,
   using the `RF_Antenna:Texas_SWRA416_868MHz_915MHz` footprint from the
   KiCad library. Sub-GHz, so the mesh is coarser and the run is quick.
+- **`dual_yagi_uda/`** — A double-sided printed Yagi-Uda for 2.4 GHz Wi-Fi,
+  100 × 150 mm: two side-by-side rows of 4 directors fed in phase through a
+  quarter-wave transformer and T, with the B.Cu ground plane as reflector.
+  A directional antenna, so the radiation pattern is the interesting part.
 - **`log_periodic_antenna/`** — A wideband log-periodic array,
   205 × 160 mm. The heaviest example: many coupled elements and a
   0.5–7 GHz sweep, with the radiation pattern taken at 3.4 GHz.
@@ -57,4 +61,4 @@ Two of the examples are derived from third-party designs and carry their own
 - `lora/` — CC BY-SA 4.0; the antenna footprint comes from the KiCad
   footprint library.
 
-`nrf_dev_board/` and `patch_antenna/` ship no separate licence file.
+`nrf_dev_board/`, `patch_antenna/` and `dual_yagi_uda/` ship no separate licence file.

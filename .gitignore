@@ -43,3 +43,9 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
